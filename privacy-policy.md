@@ -104,7 +104,7 @@ When you use the Karri app or website, we may collect:
 
 ### 2.4 Marketing data
 
-2.4.1 If you have opted in to receive marketing communications, we will hold your name and email address for that purpose (see Section 6 on Marketing).
+2.4.1 If you have opted in to receive marketing communications, we will hold your name and email address for that purpose (see Section 7 on Marketing).
 
 ## 3. GPS and Location Data
 
@@ -116,7 +116,7 @@ When you use the Karri app or website, we may collect:
 
 ### 3.2 Data minimisation
 
-3.2.1 We operate a strict data minimisation approach in respect of location data as detailed in paragraph 11.1.1
+3.2.1 We operate a strict data minimisation approach in respect of location data as detailed in paragraph 12.1.1
 
 3.2.2 Older data points are automatically deleted from our systems as new data points are received. We do not build or retain a historical log of the child's movements.
 
@@ -166,77 +166,77 @@ When you use the Karri app or website, we may collect:
 
 4.5.1 The lawful basis for processing voice message data is the performance of our contract with you (Article 6(1)(b) UK GDPR). Processing voice messages is necessary to deliver the core messaging feature of the Karri Service that you have purchased.
 
-## 5. Cookies and Tracking Technologies
+## 6. Cookies and Tracking Technologies
 
-### 5.1 What we use
+### 6.1 What we use
 
-5.1.1 We use cookies and similar tracking technologies on our website. These include:
+6.1.1 We use cookies and similar tracking technologies on our website. These include:
 
-5.1.1(a) Essential cookies: necessary for the website to function correctly;
+6.1.1(a) Essential cookies: necessary for the website to function correctly;
 
-5.1.1(b) Analytics cookies: to understand how visitors use our website (Google Analytics, Google Firebase, Google Data Studio, Hotjar);
+6.1.1(b) Analytics cookies: to understand how visitors use our website (Google Analytics, Google Firebase, Google Data Studio, Hotjar);
 
-5.1.1(c) Advertising cookies: to measure the performance of our advertising campaigns and to show relevant ads (Google Ads, Meta (Facebook/Instagram), Amazon Ads); and
+6.1.1(c) Advertising cookies: to measure the performance of our advertising campaigns and to show relevant ads (Google Ads, Meta (Facebook/Instagram), Amazon Ads); and
 
-5.1.1(d) Functional cookies: to remember your preferences and improve your experience.
+6.1.1(d) Functional cookies: to remember your preferences and improve your experience.
 
-### 5.2 Your consent
+### 6.2 Your consent
 
-5.2.1 Non-essential cookies (including analytics and advertising cookies) are only placed on your device with your consent. You will be asked to provide this consent via our cookie consent banner when you first visit our website.
+6.2.1 Non-essential cookies (including analytics and advertising cookies) are only placed on your device with your consent. You will be asked to provide this consent via our cookie consent banner when you first visit our website.
 
-5.2.2 You can withdraw or manage your cookie preferences at any time by [accessing our cookie settings tool / adjusting your browser settings].
+6.2.2 You can withdraw or manage your cookie preferences at any time by [accessing our cookie settings tool / adjusting your browser settings].
 
-5.2.3 Please note that disabling certain cookies may affect the functionality of our website.
+6.2.3 Please note that disabling certain cookies may affect the functionality of our website.
 
-## 6. Analytics
-### 6.1 Tools we use
+## 7. Analytics
+### 7.1 Tools we use
 
-6.1.1 We use analytics tools to understand how our website and app are used, to improve our products, and to measure the performance of our marketing. We use the following analytics tools:
+7.1.1 We use analytics tools to understand how our website and app are used, to improve our products, and to measure the performance of our marketing. We use the following analytics tools:
 
-6.1.1(a) Google Analytics - website traffic and user behaviour analysis;
+7.1.1(a) Google Analytics - website traffic and user behaviour analysis;
 
-6.1.1(b) Google Firebase - app usage and events data, including anonymised crash reporting and usage metrics;
+7.1.1(b) Google Firebase - app usage and events data, including anonymised crash reporting and usage metrics;
 
-6.1.1(c) Google Data Studio - data visualisation and reporting; and
+7.1.1(c) Google Data Studio - data visualisation and reporting; and
 
-6.1.1(d) Hotjar - website behaviour recording and heatmapping (records anonymised on-screen user behaviour on our website).
+7.1.1(d) Hotjar - website behaviour recording and heatmapping (records anonymised on-screen user behaviour on our website).
 
-### 6.2 Anonymisation and minimisation
+### 7.2 Anonymisation and minimisation
 
-6.2.1 Where possible, analytics data is collected in anonymised or aggregated form. We configure our analytics tools to minimize the amount of personal data processed for analytics purposes.
+7.2.1 Where possible, analytics data is collected in anonymised or aggregated form. We configure our analytics tools to minimize the amount of personal data processed for analytics purposes.
 
-6.2.2 We do not use analytics data to build individual profiles of our users or to make automated decisions about them.
+7.2.2 We do not use analytics data to build individual profiles of our users or to make automated decisions about them.
 
-### 6.3 Lawful basis
+### 7.3 Lawful basis
 
-6.3.1 The lawful basis for analytics processing is our legitimate interests in understanding how our services are used and improving them. Where analytics processing relies on cookies, it is subject to your consent as described in Section 5.
+7.3.1 The lawful basis for analytics processing is our legitimate interests in understanding how our services are used and improving them. Where analytics processing relies on cookies, it is subject to your consent as described in Section 6.
 
-## 7. Marketing Communications
-### 7.1 Our approach
+## 8. Marketing Communications
+### 8.1 Our approach
 
-7.1.1 We only send marketing communications to you if you have given us your explicit consent to do so. Consent is collected via an opt-in at the point of purchase on our Shopify store. You will not receive marketing communications from us unless you have actively ticked the relevant opt-in box during the checkout process.
+8.1.1 We only send marketing communications to you if you have given us your explicit consent to do so. Consent is collected via an opt-in at the point of purchase on our Shopify store. You will not receive marketing communications from us unless you have actively ticked the relevant opt-in box during the checkout process.
 
-### 7.2 Tools we use
+### 8.2 Tools we use
 
-7.2.1 We use the following tools to manage and send marketing communications:
+8.2.1 We use the following tools to manage and send marketing communications:
 
-7.2.1(a) Klaviyo -- email marketing and automated campaign management;
+8.2.1(a) Klaviyo -- email marketing and automated campaign management;
 
-7.2.1(b) Mailerlite -- email newsletters and campaigns; and
+8.2.1(b) Mailerlite -- email newsletters and campaigns; and
 
-7.2.1(c) Sendgrid -- transactional and marketing email delivery.
+8.2.1(c) Sendgrid -- transactional and marketing email delivery.
 
-### 7.3 Withdrawing consent
+### 8.3 Withdrawing consent
 
-7.3.1 You can withdraw your consent to receive marketing communications at any time. Every marketing email we send includes an unsubscribe link. Clicking that link will remove you from our marketing list. You can also withdraw consent by contacting us at hello@karri.io.
+8.3.1 You can withdraw your consent to receive marketing communications at any time. Every marketing email we send includes an unsubscribe link. Clicking that link will remove you from our marketing list. You can also withdraw consent by contacting us at hello@karri.io.
 
-7.3.2 Withdrawing your consent to marketing will not affect your ability to use the Karri Service or the validity of any processing that took place before you withdrew consent.
+8.3.2 Withdrawing your consent to marketing will not affect your ability to use the Karri Service or the validity of any processing that took place before you withdrew consent.
 
-7.3.3 Please note that we may still send you transactional or service-related communications (such as order confirmations, shipping updates, or important notices about your account) even if you have opted out of marketing. These communications are not marketing and do not require consent.
+8.3.3 Please note that we may still send you transactional or service-related communications (such as order confirmations, shipping updates, or important notices about your account) even if you have opted out of marketing. These communications are not marketing and do not require consent.
 
-## 8. Lawful Basis for Processing
+## 9. Lawful Basis for Processing
 
-8.1 The table below sets out the categories of personal data we process, the purposes for which we process them, and the lawful basis we rely on under UK GDPR.
+9.1 The table below sets out the categories of personal data we process, the purposes for which we process them, and the lawful basis we rely on under UK GDPR.
 
 | Category of data                                                                          	| Purpose                                                                                                             	| Lawful basis                                                                         	| Notes                                                                                                                                                                                         	|
 |-------------------------------------------------------------------------------------------	|---------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
@@ -249,15 +249,15 @@ When you use the Karri app or website, we may collect:
 | Voice message data                                                                        	| To deliver voice messages between approved devices and accounts                                                   	| Contract performance (Article 6(1)(b) UK GDPR)                                       	| Processing is necessary to provide the service you have paid for.                                                                                                                             	|
 
 
-## 9. Who We Share Your Data With
+## 10. Who We Share Your Data With
 
-### 9.1 Our approach to data sharing
+### 10.1 Our approach to data sharing
 
-9.1.1 We do not sell your personal data to third parties. We share personal data with third parties only where it is necessary to provide the Karri Service, to comply with a legal obligation, or where you have given us your consent to do so.
+10.1.1 We do not sell your personal data to third parties. We share personal data with third parties only where it is necessary to provide the Karri Service, to comply with a legal obligation, or where you have given us your consent to do so.
 
-9.1.2 All third parties who process personal data on our behalf are required to do so in accordance with our instructions and applicable data protection law. Where required, we enter into Data Processing Agreements with our processors under Article 28 of the UK GDPR.
+10.1.2 All third parties who process personal data on our behalf are required to do so in accordance with our instructions and applicable data protection law. Where required, we enter into Data Processing Agreements with our processors under Article 28 of the UK GDPR.
 
-### 9.2 Third-party provider schedule
+### 10.2 Third-party provider schedule
 
 The following table sets out the categories of third-party providers we use, what data they receive, and why.
 
@@ -351,150 +351,150 @@ The following table sets out the categories of third-party providers we use, wha
 |------------	|----------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | AssemblyAI 	| Voice message transcription (speech-to-text) 	| Audio files submitted for transcription by account holders; transcribed text returned to app. Transfer mechanism: UK-US Data Bridge (AssemblyAI is certified under the UK Extension to the EU-US Data Privacy Framework). DPA in place via AssemblyAI standard terms. 	|
 
-## 9.3 Other disclosures
-9.3.1 We may also disclose your personal data:
+## 10.3 Other disclosures
+10.3.1 We may also disclose your personal data:
 
-9.3.1(a) where required by law, regulation, or court order;
+10.3.1(a) where required by law, regulation, or court order;
 
-9.3.1(b) to law enforcement or regulatory authorities where we are legally obliged to do so;
+10.3.1(b) to law enforcement or regulatory authorities where we are legally obliged to do so;
 
-9.3.1(c) to professional advisers (including lawyers, accountants, and auditors) under obligations of confidentiality; and
+10.3.1(c) to professional advisers (including lawyers, accountants, and auditors) under obligations of confidentiality; and
 
-9.3.1(d) in connection with a business sale, merger, acquisition, or restructuring, where personal data may be transferred to the new owner or operator of the business.
+10.3.1(d) in connection with a business sale, merger, acquisition, or restructuring, where personal data may be transferred to the new owner or operator of the business.
 
-## 10. International Transfers of Personal Data
-### 10.1 Our own servers
+## 11. International Transfers of Personal Data
+### 11.1 Our own servers
 
-10.1.1 Karri's own servers, including those on which we store account data and location data, are based within the European Union. The EU and the UK have mutual adequacy decisions, meaning personal data can flow freely between the UK and EU without the need for additional transfer mechanisms.
+11.1.1 Karri's own servers, including those on which we store account data and location data, are based within the European Union. The EU and the UK have mutual adequacy decisions, meaning personal data can flow freely between the UK and EU without the need for additional transfer mechanisms.
 
-### 10.2 Transfers to third countries via third-party providers
+### 11.2 Transfers to third countries via third-party providers
 
-10.2.1 Some of the third-party providers listed in Section 9 are based in the United States or other countries outside the UK. When we transfer personal data to such providers, we ensure that appropriate safeguards are in place.
+11.2.1 Some of the third-party providers listed in Section 10 are based in the United States or other countries outside the UK. When we transfer personal data to such providers, we ensure that appropriate safeguards are in place.
 
-10.2.2 For the purposes of transfers to the United States, the primary mechanisms we rely on are:
+11.2.2 For the purposes of transfers to the United States, the primary mechanisms we rely on are:
 
-10.2.2(a) UK-US Data Bridge (UK Extension to the EU-US Data Privacy Framework): Where a US-based provider is certified under the UK-US Data Bridge (the UK Extension to the EU-US Data Privacy Framework), we rely on that adequacy mechanism for the transfer. The UK-US Data Bridge entered into force on 12 October 2023 and allows personal data to be transferred from the UK to certified US organisations without the need for additional safeguards. We take steps to verify that relevant US providers are registered and active participants in the Data Privacy Framework with the UK Extension before relying on this mechanism.
+11.2.2(a) UK-US Data Bridge (UK Extension to the EU-US Data Privacy Framework): Where a US-based provider is certified under the UK-US Data Bridge (the UK Extension to the EU-US Data Privacy Framework), we rely on that adequacy mechanism for the transfer. The UK-US Data Bridge entered into force on 12 October 2023 and allows personal data to be transferred from the UK to certified US organisations without the need for additional safeguards. We take steps to verify that relevant US providers are registered and active participants in the Data Privacy Framework with the UK Extension before relying on this mechanism.
 
-10.2.2(b) International Data Transfer Agreement (IDTA) / Standard Contractual Clauses (SCCs) with UK Addendum: Where a provider is not certified under the Data Bridge, or where other transfer mechanisms are more appropriate, we use the UK International Data Transfer Agreement (IDTA) or the EU Standard Contractual Clauses with UK Addendum as approved by the ICO. These are contractual mechanisms that require the recipient to protect personal data to a standard equivalent to UK law.
+11.2.2(b) International Data Transfer Agreement (IDTA) / Standard Contractual Clauses (SCCs) with UK Addendum: Where a provider is not certified under the Data Bridge, or where other transfer mechanisms are more appropriate, we use the UK International Data Transfer Agreement (IDTA) or the EU Standard Contractual Clauses with UK Addendum as approved by the ICO. These are contractual mechanisms that require the recipient to protect personal data to a standard equivalent to UK law.
 
-10.2.3 We take steps to keep our transfer arrangements under review and to ensure that the safeguards we rely on remain valid and appropriate. Given the evolving nature of international data transfer law, we will update this section if transfer mechanisms change.
+11.2.3 We take steps to keep our transfer arrangements under review and to ensure that the safeguards we rely on remain valid and appropriate. Given the evolving nature of international data transfer law, we will update this section if transfer mechanisms change.
 
-10.2.4 For transfers to other countries (outside the US and EU), we rely on the transfer mechanisms most appropriate to the circumstances, including adequacy decisions made by the UK Government and, where necessary, contractual safeguards.
+11.2.4 For transfers to other countries (outside the US and EU), we rely on the transfer mechanisms most appropriate to the circumstances, including adequacy decisions made by the UK Government and, where necessary, contractual safeguards.
 
-10.2.5 If you would like more information about the specific safeguards we have in place for any particular transfer, please contact us at [hello@karri.io](mailto:hello@karri.io).
+11.2.5 If you would like more information about the specific safeguards we have in place for any particular transfer, please contact us at [hello@karri.io](mailto:hello@karri.io).
 
-## 11. Data Retention
-### 11.1 Location data
+## 12. Data Retention
+### 12.1 Location data
 
-11.1.1 As described in Section 3, we retain only the most recent GPS data point per device at any one time. Older data points are automatically overwritten as new data points are received.
+12.1.1 As described in Section 3, we retain only the most recent GPS data point per device at any one time. Older data points are automatically overwritten as new data points are received.
 
-### 11.2 Account and membership data
+### 12.2 Account and membership data
 
-11.2.1 Membership data is retained for the duration of your active membership and for a reasonable period afterwards, to allow us to deal with any queries, disputes, or legal claims that may arise. App account data is deleted immediately after you cancel your account. We will review and delete Membership data that is no longer necessary on a periodic basis.
+12.2.1 Membership data is retained for the duration of your active membership and for a reasonable period afterwards, to allow us to deal with any queries, disputes, or legal claims that may arise. App account data is deleted immediately after you cancel your account. We will review and delete Membership data that is no longer necessary on a periodic basis.
 
-### 11.3 Marketing data
+### 12.3 Marketing data
 
-11.3.1 If you have given us consent to receive marketing communications, we will retain your name and email address for marketing purposes until you withdraw your consent. Once you withdraw consent, we will remove you from our active marketing lists promptly.
+12.3.1 If you have given us consent to receive marketing communications, we will retain your name and email address for marketing purposes until you withdraw your consent. Once you withdraw consent, we will remove you from our active marketing lists promptly.
 
-### 11.4 Customer support records
+### 12.4 Customer support records
 
-11.4.1 We retain records of customer support interactions for as long as is necessary to resolve the matter and for a reasonable period thereafter, taking into account the possibility of follow-up queries or legal claims.
+12.4.1 We retain records of customer support interactions for as long as is necessary to resolve the matter and for a reasonable period thereafter, taking into account the possibility of follow-up queries or legal claims.
 
-### 11.5 Voice message data
+### 12.5 Voice message data
 
-11.5.1 Voice messages will be retained based on the membership type as long as the account remains active but are currently not subject to automatic deletion. When an account is closed or deleted, voice messages stored on Karri's servers in chats owned by the account holder are deleted. Voice messages in chats that are still active after account closure remain subject to Karri's plan-based message retention period. Our  retention approach will be under continuous review in light of the storage limitation principle under UK GDPR Article 5(1)(e)
+12.5.1 Voice messages will be retained based on the membership type as long as the account remains active but are currently not subject to automatic deletion. When an account is closed or deleted, voice messages stored on Karri's servers in chats owned by the account holder are deleted. Voice messages in chats that are still active after account closure remain subject to Karri's plan-based message retention period. Our  retention approach will be under continuous review in light of the storage limitation principle under UK GDPR Article 5(1)(e)
 
-### 11.6 General
+### 12.6 General
 
-11.6.1 In some cases, we may be required by law to retain certain data for a minimum period (for example, financial and accounting records). In such cases, we will retain the data for the minimum period required by law and delete it thereafter.
+12.6.1 In some cases, we may be required by law to retain certain data for a minimum period (for example, financial and accounting records). In such cases, we will retain the data for the minimum period required by law and delete it thereafter.
 
-11.6.2 When we no longer need personal data, we delete or anonymise it securely.
+12.6.2 When we no longer need personal data, we delete or anonymise it securely.
 
-## 12. Security
+## 13. Security
 
-12.1 We take the security of your personal data seriously. We implement appropriate technical and organisational measures to protect your data against unauthorised access, loss, disclosure, or destruction.
+13.1 We take the security of your personal data seriously. We implement appropriate technical and organisational measures to protect your data against unauthorised access, loss, disclosure, or destruction.
 
-12.2 These measures include, but are not limited to:
+13.2 These measures include, but are not limited to:
 
-12.2.1(a) access controls and role-based permissions limiting who within Karri can access personal data;
+13.2.1(a) access controls and role-based permissions limiting who within Karri can access personal data;
 
-12.2.1(b) encrypted data transmission;
+13.2.1(b) encrypted data transmission;
 
-12.2.1(c) EU-based server infrastructure; and
+13.2.1(c) EU-based server infrastructure; and
 
-12.2.1(d) strict internal policies on data access, particularly in relation to location data (see Section 3.5).
+13.2.1(d) strict internal policies on data access, particularly in relation to location data (see Section 3.5).
 
-12.3 No method of electronic transmission or storage is 100% secure. While we do our best to protect your personal data, we cannot guarantee its absolute security. If you become aware of any potential security concern relating to your account, please contact us at [privacy@karri.io](mailto:privacy@karri.io).
+13.3 No method of electronic transmission or storage is 100% secure. While we do our best to protect your personal data, we cannot guarantee its absolute security. If you become aware of any potential security concern relating to your account, please contact us at [privacy@karri.io](mailto:privacy@karri.io).
 
-## 13. Your Rights Under UK GDPR
+## 14. Your Rights Under UK GDPR
 
-### 13.1 Overview of your rights
+### 14.1 Overview of your rights
 
-13.1.1 As a data subject under UK data protection law, you have the following rights in relation to your personal data. These rights are exercised by the account holder (the parent or guardian who holds the Karri account). Where rights relate to data processed in connection with the child, the account holder may exercise those rights on the child's behalf.
+14.1.1 As a data subject under UK data protection law, you have the following rights in relation to your personal data. These rights are exercised by the account holder (the parent or guardian who holds the Karri account). Where rights relate to data processed in connection with the child, the account holder may exercise those rights on the child's behalf.
 
-### 13.2 The right of access (Subject Access Request)
+### 14.2 The right of access (Subject Access Request)
 
-13.2.1 You have the right to request a copy of the personal data we hold about you, together with information about how we use it.
+14.2.1 You have the right to request a copy of the personal data we hold about you, together with information about how we use it.
 
-### 13.3 The right to rectification
+### 14.3 The right to rectification
 
-13.3.1 You have the right to ask us to correct any inaccurate or incomplete personal data we hold about you.
+14.3.1 You have the right to ask us to correct any inaccurate or incomplete personal data we hold about you.
 
-### 13.4 The right to erasure ("right to be forgotten")
+### 14.4 The right to erasure ("right to be forgotten")
 
-13.4.1 You have the right to ask us to delete your personal data in certain circumstances, for example where the data is no longer necessary for the purpose for which it was collected, or where you have withdrawn your consent and there is no other lawful basis for the processing.
+14.4.1 You have the right to ask us to delete your personal data in certain circumstances, for example where the data is no longer necessary for the purpose for which it was collected, or where you have withdrawn your consent and there is no other lawful basis for the processing.
 
-### 13.5 The right to restriction of processing
+### 14.5 The right to restriction of processing
 
-13.5.1 You have the right to ask us to restrict the processing of your personal data in certain circumstances, for example while we investigate a complaint about accuracy.
+14.5.1 You have the right to ask us to restrict the processing of your personal data in certain circumstances, for example while we investigate a complaint about accuracy.
 
-### 13.6 The right to data portability
+### 14.6 The right to data portability
 
-13.6.1 Where we process your personal data on the basis of your consent or in performance of a contract, and the processing is carried out by automated means, you have the right to receive your personal data in a structured, commonly used, and machine-readable format, and to have it transmitted to another controller where technically feasible.
+14.6.1 Where we process your personal data on the basis of your consent or in performance of a contract, and the processing is carried out by automated means, you have the right to receive your personal data in a structured, commonly used, and machine-readable format, and to have it transmitted to another controller where technically feasible.
 
-### 13.7 The right to object
+### 14.7 The right to object
 
-13.7.1 You have the right to object to processing of your personal data where we rely on legitimate interests as our lawful basis. We will stop processing the data unless we have compelling legitimate grounds to continue that override your interests, rights, and freedoms, or unless the processing is necessary for the establishment, exercise, or defence of legal claims.
+14.7.1 You have the right to object to processing of your personal data where we rely on legitimate interests as our lawful basis. We will stop processing the data unless we have compelling legitimate grounds to continue that override your interests, rights, and freedoms, or unless the processing is necessary for the establishment, exercise, or defence of legal claims.
 
-13.7.2 You have an unconditional right to object to the processing of your personal data for direct marketing purposes. We will stop such processing immediately upon receipt of your objection.
+14.7.2 You have an unconditional right to object to the processing of your personal data for direct marketing purposes. We will stop such processing immediately upon receipt of your objection.
 
-### 13.8 Rights in relation to automated decision-making
+### 14.8 Rights in relation to automated decision-making
 
-13.8.1 We do not make decisions about you solely by automated means that have a legal or similarly significant effect on you.
+14.8.1 We do not make decisions about you solely by automated means that have a legal or similarly significant effect on you.
 
-### 13.9 How to exercise your rights
+### 14.9 How to exercise your rights
 
-13.9.1 To exercise any of your rights, or if you have any questions about how we handle your personal data, please contact us at: [hello@karri.io](mailto:hello@karri.io).
+14.9.1 To exercise any of your rights, or if you have any questions about how we handle your personal data, please contact us at: [hello@karri.io](mailto:hello@karri.io).
 
-13.9.2 We will respond to your request within one month of receipt. In complex cases, we may extend this period by a further two months, in which case we will inform you within the first month and explain why.
+14.9.2 We will respond to your request within one month of receipt. In complex cases, we may extend this period by a further two months, in which case we will inform you within the first month and explain why.
 
-13.9.3 We will not charge a fee for handling rights requests, except in cases where a request is manifestly unfounded or excessive, in which case we may charge a reasonable administrative fee.
+14.9.3 We will not charge a fee for handling rights requests, except in cases where a request is manifestly unfounded or excessive, in which case we may charge a reasonable administrative fee.
 
-### 13.10 Right to complain to the Information Commissioner's Office (ICO)
+### 14.10 Right to complain to the Information Commissioner's Office (ICO)
 
-13.10.1 If you are unhappy with how we have handled your personal data, or with our response to a rights request, you have the right to lodge a complaint with the Information Commissioner's Office (ICO), the UK's data protection supervisory authority.
+14.10.1 If you are unhappy with how we have handled your personal data, or with our response to a rights request, you have the right to lodge a complaint with the Information Commissioner's Office (ICO), the UK's data protection supervisory authority.
 
-13.10.2 You can contact the ICO at:
+14.10.2 You can contact the ICO at:
 
 Website: [www.ico.org.uk](https://www.ico.org.uk)
 
 Helpline: 0303 123 1113
 
-13.10.3 We would, however, welcome the opportunity to address any concerns you have before you contact the ICO. Please reach out to us at hello@karri.io in the first instance.
+14.10.3 We would, however, welcome the opportunity to address any concerns you have before you contact the ICO. Please reach out to us at hello@karri.io in the first instance.
 
-## 14. Links to Third-Party Websites and Services
+## 15. Links to Third-Party Websites and Services
 
-14.1 Our website and app may contain links to third-party websites or services. We are not responsible for the privacy practices of those third parties. We encourage you to read the privacy policy of any third-party service before providing them with your personal data.
+15.1 Our website and app may contain links to third-party websites or services. We are not responsible for the privacy practices of those third parties. We encourage you to read the privacy policy of any third-party service before providing them with your personal data.
 
-## 15. Changes to this Policy
+## 16. Changes to this Policy
 
-15.1 We are committed to reviewing and improving our data protection practices on an ongoing basis.
+16.1 We are committed to reviewing and improving our data protection practices on an ongoing basis.
 
-15.2 We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. When we make material changes, we will notify you by email (to the address associated with your account) or by a prominent notice on our website, ahead of the changes taking effect.
+16.2 We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. When we make material changes, we will notify you by email (to the address associated with your account) or by a prominent notice on our website, ahead of the changes taking effect.
 
-15.3 The current version of this policy, with its effective date and version number, will always be available at karri.io.
+16.3 The current version of this policy, with its effective date and version number, will always be available at karri.io.
 
-## 16. Contact Us
+## 17. Contact Us
 
 If you have any questions, concerns, or requests in relation to this Privacy Policy or our data practices, please contact us:
 
