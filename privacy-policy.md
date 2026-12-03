@@ -84,9 +84,9 @@ payment card details);
 
 ### 2.2 Usage and device data
 
-When you use the Karri app or website, we may collect:
+When you use the Karri app, the Karri Messenger device or our website, we may collect:
 
-2.2.1 your IP address;
+2.2.1 your IP address and related connection data. IP addresses are processed whenever the app or the device connects to our Services or to another participant, and are used to route that connection. Where a voice call is connected directly between participants, the other participant's app or device can see the network address used for that connection. Karri Messenger devices connect via mobile data or WiFi; when on WiFi, this may be the public address of the home or other network the device is using;
 
 2.2.2 device information, including device model, operating system, and app version;
 
@@ -165,6 +165,38 @@ When you use the Karri app or website, we may collect:
 ### 4.5 Lawful basis
 
 4.5.1 The lawful basis for processing voice message data is the performance of our contract with you (Article 6(1)(b) UK GDPR). Processing voice messages is necessary to deliver the core messaging feature of the Karri Service that you have purchased.
+
+## 5. Voice Call Data
+
+5.1 In addition to voice messages, the Karri Service allows real-time voice calls between the Karri Messenger device and the Karri app, and between the devices of children who have been mutually approved by their respective account holders. The account holder decides who may call the device and whom the device may call, and can change these permissions at any time in the Karri app. Karri Messenger devices do not have a phone number and cannot be called through ordinary telephone networks.
+
+### 5.2 What we store
+
+5.2.1 Karri cannot listen to calls. Calls are not recorded or transcribed, and call audio is not stored by Karri. Call audio is encrypted between the participants' devices, and the keys needed to decrypt it exist only on those devices. Where a direct connection between participants is not possible, the encrypted audio is passed on by a relay server operated by Karri within the European Union. The relay server cannot decrypt or access the audio.
+
+5.2.2 For each call, we store a call record containing the participating accounts and devices, the start and end time, the duration, and the outcome of the call (for example answered, missed or declined). We use call records to operate the calling feature, to troubleshoot problems with it and, where the Karri app offers this, to show you a history of your calls. On iPhone, calls also appear in your phone's own call history (see paragraph 5.5.1).
+
+5.2.3 We also collect technical call quality data, such as connection type, latency and packet loss, to maintain and improve the quality of calls. Call quality data does not include call audio and is pseudonymised: it is linked to a technical identifier rather than to your name or contact details.
+
+### 5.3 Who can access voice call data
+
+5.3.1 Nobody at Karri can listen to calls (see paragraph 5.2.1). The call records described in paragraph 5.2.2 show who took part in a call, when and for how long, but never what was said. Within Karri, they can be viewed only by the same personnel who may access voice message data (see paragraph 4.3.1), and only when necessary, for example to fix a fault.
+
+5.3.2 Our internal staff may access pseudonymised call statistics, such as the number and duration of calls, for reporting and service improvement purposes. These statistics do not show names or contact details and are not used to identify individual users.
+
+### 5.4 Incoming call notifications
+
+5.4.1 To alert the Karri app to an incoming call, we send a push notification via Google Firebase Cloud Messaging and, on iOS, Apple's push notification service. These notifications contain only a technical signal that a call is incoming; they do not contain call audio, names or other content.
+
+### 5.5 Call history on iPhone
+
+5.5.1 On iOS, the Karri app uses Apple's CallKit so that Karri calls can be answered like ordinary phone calls. As a result, Karri calls appear in the Recents list of your iPhone's Phone app and, if you use iCloud, are synced to your other Apple devices. This information is managed by Apple under your device settings and is not controlled by Karri.
+
+### 5.6 Lawful basis
+
+5.6.1 The lawful basis for processing call records and incoming call notifications is the performance of our contract with you (Article 6(1)(b) UK GDPR), as this processing is necessary to deliver the calling feature of the Karri Service.
+
+5.6.2 The lawful basis for processing call quality data and call statistics is our legitimate interests in maintaining and improving the quality of the Karri Service (Article 6(1)(f) UK GDPR).
 
 ## 6. Cookies and Tracking Technologies
 
@@ -247,6 +279,7 @@ When you use the Karri app or website, we may collect:
 | Advertising data (via advertising cookies and pixels)                                     	| To measure and improve the performance of our advertising campaigns; to show relevant advertising                   	| Consent (Article 6(1)(a) UK GDPR)                                                    	| Advertising cookies are only placed with your consent via our cookie consent mechanism.                                                                                                       	|
 | Customer support data                                                                     	| To manage and respond to support queries                                                                            	| Contract performance and Legitimate interests  (Article 6(1)(b) and 6(1)(f) UK GDPR) 	| Processing is necessary to fulfil our support obligations.                                                                                                                                    	|
 | Voice message data                                                                        	| To deliver voice messages between approved devices and accounts                                                   	| Contract performance (Article 6(1)(b) UK GDPR)                                       	| Processing is necessary to provide the service you have paid for.                                                                                                                             	|
+| Voice call data (call records, call quality data, push notification tokens) 	| To connect calls between approved devices and accounts; to operate, troubleshoot and improve the calling feature 	| Contract performance and Legitimate interests (Article 6(1)(b) and 6(1)(f) UK GDPR) 	| Call audio is not recorded or stored. Our legitimate interest is in maintaining and improving call quality. 	|
 
 
 ## 10. Who We Share Your Data With
@@ -266,7 +299,7 @@ The following table sets out the categories of third-party providers we use, wha
 | Provider                  	| Purpose                                                   	| Data shared                             	|
 |---------------------------	|-----------------------------------------------------------	|-----------------------------------------	|
 | Amazon Web Services (AWS) 	| Cloud hosting for our database and backend infrastructure 	| Account data, usage data, location data 	|
-| Hetzner Online GmbH       	| Cloud hosting for our data and backend infrastructure     	| Account data, usage data, location data 	|
+| Hetzner Online GmbH       	| Cloud hosting for our data and backend infrastructure, including the relay server for voice calls 	| Account data, usage data, location data, call records, encrypted call audio in transit (relayed only, not accessible or stored) 	|
 
 #### Analytics
 
@@ -274,7 +307,7 @@ The following table sets out the categories of third-party providers we use, wha
 |--------------------	|---------------------------------------------	|--------------------------------------------------------------------------------------	|
 | Google Analytics   	| Website traffic and behaviour analysis      	| Anonymised usage and event data; IP addresses (subject to IP anonymisation settings) 	|
 | Google Firebase    	| App analytics and crash reporting           	| Anonymised app usage and events data; device identifiers                             	|
-| Google Data Studio 	| Internal reporting and data visualisation   	| Aggregated analytics data                                                            	|
+| Google Data Studio 	| Internal reporting and data visualisation   	| Aggregated analytics data, pseudonymised call statistics 	|
 | Hotjar             	| Website behaviour recording and heatmapping 	| Anonymised on-screen behaviour data; masked form interactions                        	|
 
 #### Marketing and CRM
@@ -313,6 +346,13 @@ The following table sets out the categories of third-party providers we use, wha
 | The Pack Smart Group Ltd (3PL) 	| Third-party logistics and order fulfilment 	| Name, delivery address, order details 	|
 | Royal Mail                     	| Parcel delivery                            	| Name, delivery address                	|
 | DPD                            	| Parcel delivery                            	| Name, delivery address                	|
+
+#### Push Notifications
+
+| Provider 	| Purpose 	| Data shared 	|
+|----------	|---------	|-------------	|
+| Google Firebase Cloud Messaging 	| Delivery of push notifications, including incoming call alerts 	| Device push tokens and notification delivery data. Notifications contain no message or call content. 	|
+| Apple Push Notification service 	| Delivery of push notifications to iOS devices, including incoming call alerts 	| Device push tokens and notification delivery data. Notifications contain no message or call content. 	|
 
 #### App Stores
 
@@ -365,7 +405,7 @@ The following table sets out the categories of third-party providers we use, wha
 ## 11. International Transfers of Personal Data
 ### 11.1 Our own servers
 
-11.1.1 Karri's own servers, including those on which we store account data and location data, are based within the European Union. The EU and the UK have mutual adequacy decisions, meaning personal data can flow freely between the UK and EU without the need for additional transfer mechanisms.
+11.1.1 Karri's own servers, including those on which we store account data, location data and call records, and the relay server used for voice calls, are based within the European Union. The EU and the UK have mutual adequacy decisions, meaning personal data can flow freely between the UK and EU without the need for additional transfer mechanisms.
 
 ### 11.2 Transfers to third countries via third-party providers
 
@@ -404,11 +444,15 @@ The following table sets out the categories of third-party providers we use, wha
 
 12.5.1 Voice messages will be retained based on the membership type as long as the account remains active but are currently not subject to automatic deletion. When an account is closed or deleted, voice messages stored on Karri's servers in chats owned by the account holder are deleted. Voice messages in chats that are still active after account closure remain subject to Karri's plan-based message retention period. Our  retention approach will be under continuous review in light of the storage limitation principle under UK GDPR Article 5(1)(e)
 
-### 12.6 General
+### 12.6 Voice call data
 
-12.6.1 In some cases, we may be required by law to retain certain data for a minimum period (for example, financial and accounting records). In such cases, we will retain the data for the minimum period required by law and delete it thereafter.
+12.6.1 Call audio is not stored (see paragraph 5.2.1). Call records and call quality data are kept for 90 days after the call and then deleted. If an account is closed or deleted before then, the call records associated with that account are deleted with it.
 
-12.6.2 When we no longer need personal data, we delete or anonymise it securely.
+### 12.7 General
+
+12.7.1 In some cases, we may be required by law to retain certain data for a minimum period (for example, financial and accounting records). In such cases, we will retain the data for the minimum period required by law and delete it thereafter.
+
+12.7.2 When we no longer need personal data, we delete or anonymise it securely.
 
 ## 13. Security
 
@@ -420,9 +464,11 @@ The following table sets out the categories of third-party providers we use, wha
 
 13.2.1(b) encrypted data transmission;
 
-13.2.1(c) EU-based server infrastructure; and
+13.2.1(c) EU-based server infrastructure;
 
-13.2.1(d) strict internal policies on data access, particularly in relation to location data (see Section 3.5).
+13.2.1(d) strict internal policies on data access, particularly in relation to location data (see Section 3.5); and
+
+13.2.1(e) encryption of voice call audio between the participants' devices (see paragraph 5.2.1).
 
 13.3 No method of electronic transmission or storage is 100% secure. While we do our best to protect your personal data, we cannot guarantee its absolute security. If you become aware of any potential security concern relating to your account, please contact us at [privacy@karri.io](mailto:privacy@karri.io).
 
@@ -508,6 +554,7 @@ Website: [karri.io](https://karri.io)
 
 | Version 	| Date       	| Summary of changes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    	|
 |---------	|------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| 2.2     	| 02.12.2026 	| Added a new Section 5 (Voice Call Data) and renumbered the following sections; clarified processing of IP addresses and connection data (Section 2.2.1); added call data to the lawful basis table (Section 9.1), the third-party schedule including push notification providers (Section 10.2), international transfers (Section 11.1), retention (Section 12.6) and security (Section 13.2). 	|
 | 2.1     	| 15.09.2026 	| Clarified use of voice message data in Section 8.1; minor formatting and typographical error corrections. 	|
 | 2.0     	| 27.05.2026 	| Full redraft incorporating: dedicated Children's Data section; GPS and Location Data section with retention details; Voice Messaging placeholder section; named Third-Party Schedule; updated International Transfers section (UK-US Data Bridge / IDTA / SCCs); updated Marketing section with named tools and consent basis; Lawful Basis Table; expanded Data Subject Rights section including ICO complaint route; Data Retention section; general plain English rewrite.  Prepared by Kyra Law for Karri.io Ltd. 	|
 | 1.0     	| 17.01.2025 	| Original privacy policy published at https://karri.io/pages/our-privacy-policy                                                                                                                                                                                                                                                                                                                                                                                                                                        	|

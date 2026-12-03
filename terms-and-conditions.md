@@ -2,13 +2,13 @@
 
 ## KARRI.IO Terms and Conditions
 
-Updated: 02.11.2026
+Updated: 02.12.2026
 
 These Terms explain the basis on which Karri.io Ltd provides the Karri website, app, Karri Messenger device and related communications. Please read them carefully before you buy a Device or Membership, create an account or use the Services.
 
 ## 1. Who these Terms apply to
 
-1.1 These Terms are for the parent or guardian who sets up and manages the Account. Your child can use Karri with your permission, but you manage the Account and Membership. In these Terms: Account means the account you create and manage for the Services; Account Holder means a parent or legal guardian aged 18 or over who contracts with us; Approved Contacts means people you approve to communicate with your child; Device means a Karri Messenger and related hardware; Membership means the subscription that enables the relevant connectivity and Services; and Services means our website, Karri app, Device and related communications.
+1.1 These Terms are for the parent or guardian who sets up and manages the Account. Your child can use Karri with your permission, but you manage the Account and Membership. In these Terms: Account means the account you create and manage for the Services; Account Holder means a parent or legal guardian aged 18 or over who contracts with us; Approved Contacts means people you approve to contact your child; Device means a Karri Messenger and related hardware; Membership means the subscription that enables the relevant connectivity and Services; and Services means our website, Karri app, Device and related communications.
 
 1.2 You and your mean the Account Holder. Karri, we, us and our mean Karri.io Ltd. These Terms are between you and us only. Your child may use the Device and Services with your permission, but is not a party to this contract.
 
@@ -26,9 +26,11 @@ These Terms explain the basis on which Karri.io Ltd provides the Karri website, 
 
 2.5 The Device uses an integrated SIM and may also depend on network coverage, Wi-Fi, signal availability, third-party operators and other services outside our reasonable control. Coverage and performance can vary by location, Membership plan and local conditions. We do not guarantee uninterrupted Services.
 
-2.6 GPS positioning can be affected by coverage, surroundings and device settings. GPS tracking, geofencing and SOS alerts are supplementary safety aids to support parental oversight with people you approve. They are not an emergency response or life-saving service, and must not be relied on as a substitute for supervision, emergency services or other appropriate safety measures.
+2.6 GPS positioning can be affected by coverage, surroundings and device settings. GPS tracking, geofencing and SOS alerts are supplementary safety aids to support parental oversight with people you approve. They are not an emergency response or life-saving service, and must not be relied on as a substitute for supervision, emergency services or other appropriate safety measures. Voice calls through Karri cannot be used to contact emergency services, and the Device is not a replacement for a mobile phone or landline.
 
 2.7 If you believe a Device is faulty, contact us with your order details and a description of the issue. Your statutory rights are not affected.
+
+2.8 Some features, such as voice calls, are only available on certain Device models and may depend on your Membership plan. We will tell you which features are included when you buy, or when we introduce a new feature.
 
 ## 3. Safe use and child protection
 
@@ -36,7 +38,7 @@ These Terms explain the basis on which Karri.io Ltd provides the Karri website, 
 
 3.2 You must not, and must not allow a child or another person to, misuse the Services, interfere with our systems, send harmful material, harass, exploit, groom, defraud or otherwise harm anyone. We may remove content, block contacts, restrict access, suspend or close an Account, and take other reasonable action to protect users or comply with law. This may include reporting matters to the police or another appropriate authority where required or appropriate. Karri provides an expedited in-app route for reporting suspected abuse on the Karri platform. We treat child-safety reports as urgent and escalate them internally for appropriate action.
 
-3.3 Only Approved Contacts can communicate with your child. When children message each other through Karri, both relevant Account Holders must approve the connection before it is set up. The Services are not designed for anonymous or unsolicited messaging.
+3.3 Only Approved Contacts can contact your child, whether by message or by call. When children message or call each other through Karri, both relevant Account Holders must approve the connection before it is set up. The Device does not have a phone number and cannot be called through ordinary telephone networks. The Services are not designed for anonymous or unsolicited messages or calls.
 
 3.4 If you need help with the Services, want to make a complaint, have a question about a return or warranty claim, want to close your Account, or need to report a safety concern, contact us at [hello@karri.io](mailto:hello@karri.io).
 
@@ -44,13 +46,15 @@ These Terms explain the basis on which Karri.io Ltd provides the Karri website, 
 
 3.6 Where the app or Device provides a voice-recording feature, the app or Device will display a clear indicator while a voice message is being recorded.
 
+3.6A The Device displays a clear indicator while a call is in progress. A call to the Device only connects once it is answered on the Device, and your child can decline or end a call at any time. Calls are not recorded.
+
 3.7 We will not use renewal or upgrade messaging visible to a child to pressure them to purchase, use language such as "buy now" or "upgrade now", or ask them to persuade someone else to buy a Membership.
 
 ## 4. App, privacy, third-party services and intellectual property
 
 4.1 Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable and revocable licence to use the app with your Device and Services. Additional terms apply if you download or use the app through the Apple App Store or Google Play. Please see clause 8.
 
-4.2 Our [Privacy Policy](privacy-policy.md) explains how we handle personal data, including the Account Holder model, GPS and voice-message data, data deletion requests, and the third parties supporting the Services. The app may offer optional voice-message transcription. If you enable it, the feature is handled as described in the Privacy Policy.
+4.2 Our [Privacy Policy](privacy-policy.md) explains how we handle personal data, including the Account Holder model, GPS, voice-message and voice-call data, data deletion requests, and the third parties supporting the Services. The app may offer optional voice-message transcription. If you enable it, the feature is handled as described in the Privacy Policy.
 
 4.3 The Services may link to or integrate with third-party services. Their own terms and privacy notices will apply.
 
@@ -124,4 +128,5 @@ These Terms explain the basis on which Karri.io Ltd provides the Karri website, 
 
 | Version 	| Date       	| Summary of changes                                                                                                   	|
 |---------	|------------	|----------------------------------------------------------------------------------------------------------------------	|
+| 3.1     	| 03.12.2026 	| Added voice calls: emergency-use limitation (2.6), feature availability by Device model and Membership plan (2.8), Approved Contacts for calls (1.1, 3.3), call indicator and answering (3.6A), Privacy Policy reference (4.2). 	|
 | 3.0     	| 02.11.2026 	| Terms and Conditions as published at https://karri.io/pages/terms-and-conditions; Revised version by Kyra Law. First version held in this repository 	|
